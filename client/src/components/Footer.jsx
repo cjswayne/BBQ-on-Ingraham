@@ -4,7 +4,11 @@ import logo from "../assets/bbqoningraham-logo.png";
 
 export const Footer = () => {
   const { pathname } = useLocation();
-  const siteTitle = pathname.startsWith("/thanksgiving") ? "Thanksgiving on Ingraham" : "BBQ On Ingraham";
+  const siteTitle = pathname.startsWith("/thanksgiving")
+    ? "Thanksgiving on Ingraham"
+    : pathname.startsWith("/christmas")
+      ? "Christmas on Ingraham"
+      : "BBQ On Ingraham";
 
   return (
     <footer className="relative z-10 border-t border-black/5 bg-pb-ocean px-4 py-6 text-white">

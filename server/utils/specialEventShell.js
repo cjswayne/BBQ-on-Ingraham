@@ -22,6 +22,23 @@ const SHELLS = {
         </div>
       </div>
     </div>`
+  },
+  "/christmas": {
+    title: "Christmas on Ingraham",
+    description:
+      "Christmas on Ingraham, Friday Dec 25 at 5pm. A neighborhood Christmas potluck, then the game together. Bring a dish and RSVP.",
+    skeleton: `<div id="hero-skeleton" class="hero-skel">
+      <div class="hero-skel-bg" style="background:linear-gradient(to bottom right,#173A26,#9E1B24)"></div>
+      <div class="hero-skel-content">
+        <p class="hero-skel-sub">A special holiday potluck</p>
+        <h1 class="hero-skel-h1">Christmas on Ingraham</h1>
+        <p class="hero-skel-desc">Friday, December 25 at 5pm. Christmas game watch party after dinner.</p>
+        <p class="hero-skel-desc">4262 Ingraham St, San Diego, CA 92109</p>
+        <div class="hero-skel-actions">
+          <a class="hero-skel-cta" href="#rsvp" style="background:#B3202A">RSVP for Christmas</a>
+        </div>
+      </div>
+    </div>`
   }
 };
 
