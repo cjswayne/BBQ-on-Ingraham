@@ -1,0 +1,70 @@
+/* Christmas palette, applied to the whole page while /christmas is open
+   (the body gets .christmas-theme). Overrides the BBQ palette utilities. */
+.christmas-theme {
+  --color-pb-ocean: #1F5135;
+  --color-pb-palm: #B3202A;
+  --color-pb-driftwood: #5E6B4E;
+  --color-pb-sand: #EDE3D1;
+  --color-pb-ink: #173A26;
+  --color-pb-cream: #FBF7F0;
+  --color-pb-mist: #FDFAF4;
+  --color-pb-grape: #7A1520;
+  --color-pb-seafoam: #2E6B47;
+  --color-pb-coral: #C9433C;
+  --color-pb-lavender: #E3D3B8;
+  --color-pb-neon: #7A1520;
+  background-color: #EDE3D1;
+}
+
+.christmas-theme .bg-pb-mist { background-color: #FDFAF4; }
+.christmas-theme .bg-pb-ocean { background-color: #1F5135; }
+.christmas-theme .bg-pb-palm { background-color: #B3202A; }
+.christmas-theme .bg-pb-palm\/10 { background-color: color-mix(in srgb, #B3202A 10%, transparent); }
+.christmas-theme .bg-pb-palm\/30 { background-color: color-mix(in srgb, #B3202A 30%, transparent); }
+.christmas-theme .bg-pb-palm\/5 { background-color: color-mix(in srgb, #B3202A 5%, transparent); }
+.christmas-theme .bg-pb-sand\/60 { background-color: color-mix(in srgb, #EDE3D1 60%, transparent); }
+.christmas-theme .bg-pb-sand\/40 { background-color: color-mix(in srgb, #EDE3D1 40%, transparent); }
+.christmas-theme .bg-pb-cream { background-color: #FBF7F0; }
+.christmas-theme .border-pb-driftwood { border-color: #5E6B4E; }
+.christmas-theme .border-pb-driftwood\/10 { border-color: color-mix(in srgb, #5E6B4E 10%, transparent); }
+.christmas-theme .border-pb-driftwood\/30 { border-color: color-mix(in srgb, #5E6B4E 30%, transparent); }
+.christmas-theme .border-pb-driftwood\/20 { border-color: color-mix(in srgb, #5E6B4E 20%, transparent); }
+.christmas-theme .border-pb-ocean\/15 { border-color: color-mix(in srgb, #1F5135 15%, transparent); }
+.christmas-theme .border-pb-ocean\/20 { border-color: color-mix(in srgb, #1F5135 20%, transparent); }
+.christmas-theme .border-pb-ocean\/30 { border-color: color-mix(in srgb, #1F5135 30%, transparent); }
+.christmas-theme .border-pb-palm\/30 { border-color: color-mix(in srgb, #B3202A 30%, transparent); }
+.christmas-theme .border-pb-palm\/40 { border-color: color-mix(in srgb, #B3202A 40%, transparent); }
+.christmas-theme .focus\:ring-pb-palm:focus { --tw-ring-color: #B3202A; }
+.christmas-theme .hover\:bg-pb-cream:hover { background-color: #FBF7F0; }
+.christmas-theme .hover\:bg-pb-mist:hover { background-color: #FDFAF4; }
+.christmas-theme .hover\:bg-pb-ocean\/5:hover { background-color: color-mix(in srgb, #1F5135 5%, transparent); }
+.christmas-theme .hover\:bg-pb-palm\/10:hover { background-color: color-mix(in srgb, #B3202A 10%, transparent); }
+.christmas-theme .hover\:bg-pb-sand\/40:hover { background-color: color-mix(in srgb, #EDE3D1 40%, transparent); }
+.christmas-theme .hover\:text-pb-ink:hover { color: #173A26; }
+.christmas-theme .text-pb-driftwood { color: #5E6B4E; }
+.christmas-theme .text-pb-ink { color: #173A26; }
+.christmas-theme .text-pb-ocean { color: #1F5135; }
+.christmas-theme .text-pb-palm { color: #B3202A; }
+.christmas-theme .text-pb-grape { color: #7A1520; }
+.christmas-theme .bg-pb-grape\/10 { background-color: color-mix(in srgb, #7A1520 10%, transparent); }
+
+.christmas-theme .surface-card {
+  /* Same warm gradient as the hero. */
+  background: linear-gradient(135deg, #FBF7F0 0%, #F3E6D3 55%, #E6D2B5 100%);
+  border-color: rgba(179, 32, 42, 0.2);
+  box-shadow: 0 20px 40px rgba(23, 58, 38, 0.28);
+  backdrop-filter: none;
+}
+
+.christmas-theme .input-field {
+  background: rgba(255, 252, 247, 0.95);
+  border-color: rgba(94, 107, 78, 0.3);
+  color: #173A26;
+}
+
+.christmas-theme .input-field:focus {
+  outline: 2px solid rgba(179, 32, 42, 0.25);
+  border-color: #B3202A;
+}
+
+.christmas-theme input[type="checkbox"] { accent-color: #B3202A; }

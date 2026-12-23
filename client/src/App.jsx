@@ -3,11 +3,13 @@ import { Route, Routes } from "react-router-dom";
 
 import { Footer } from "./components/Footer.jsx";
 import { Header } from "./components/Header.jsx";
+import { ChristmasPageSkeleton } from "./components/ChristmasSkeleton.jsx";
 import { ThanksgivingPageSkeleton } from "./components/ThanksgivingSkeleton.jsx";
 import Home from "./pages/Home.jsx";
 
 const AboutPage = lazy(() => import("./pages/About.jsx"));
 const AdminPage = lazy(() => import("./pages/Admin.jsx"));
+const ChristmasPage = lazy(() => import("./pages/Christmas.jsx"));
 const CreateAccountPage = lazy(() => import("./pages/CreateAccount.jsx"));
 const GalleryPage = lazy(() => import("./pages/Gallery.jsx"));
 const ProfilePage = lazy(() => import("./pages/Profile.jsx"));
@@ -34,6 +36,14 @@ const App = () => {
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/admin" element={<AdminPage />} />
+          <Route
+            path="/christmas"
+            element={
+              <Suspense fallback={<ChristmasPageSkeleton />}>
+                <ChristmasPage />
+              </Suspense>
+            }
+          />
           <Route path="/create-account" element={<CreateAccountPage />} />
           <Route path="/gallery" element={<GalleryPage />} />
           <Route path="/profile" element={<ProfilePage />} />

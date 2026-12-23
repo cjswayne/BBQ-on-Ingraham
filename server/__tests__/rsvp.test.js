@@ -142,6 +142,22 @@ describe("rsvp routes", () => {
     expect(await RSVP.countDocuments({ eventId: thanksgivingEvent._id })).toBe(1);
   });
 
+  it("stores Christmas RSVPs on their own event, apart from Thanksgiving", async () => {
+    const response = await request(app).post("/api/rsvps").send({
+      eventSlug: "christmas",
+      name: "Santa Fan",
+      food: "Ham",
+      guestCount: 1
+    });
+
+    expect(response.status).toBe(201);
+
+    const christmasEvent = await Event.findOne({ slug: "christmas" });
+    expect(christmasEvent.title).toBe("Christmas on Ingraham");
+    expect(christmasEvent.date.toISOString()).toBe("2026-12-25T08:00:00.000Z");
+    expect(await RSVP.countDocuments({ eventId: christmasEvent._id })).toBe(1);
+  });
+
   it("rejects RSVPs for an unknown special event", async () => {
     const response = await request(app).post("/api/rsvps").send({
       eventSlug: "not-an-event",

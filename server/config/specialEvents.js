@@ -9,6 +9,14 @@ export const SPECIAL_EVENTS = {
     month: 11,
     day: 26,
     timeLabel: "5pm"
+  },
+  christmas: {
+    slug: "christmas",
+    title: "Christmas on Ingraham",
+    year: 2026,
+    month: 12,
+    day: 25,
+    timeLabel: "5pm"
   }
 };
 

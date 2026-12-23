@@ -15,6 +15,8 @@ import { formatEventDateLabel } from "../utils/date.js";
 
 // Thanksgiving on Ingraham promo shows on the home page until the day after the event
 const THANKSGIVING_PROMO_ENDS = new Date("2026-11-27T08:00:00Z");
+// Christmas on Ingraham promo shows on the home page until the day after the event
+const CHRISTMAS_PROMO_ENDS = new Date("2026-12-26T08:00:00Z");
 
 const AVATAR_COLORS = [
   "#FF4136",
@@ -400,6 +402,26 @@ const Home = () => {
           </div>
         )}
 
+
+        {new Date() < CHRISTMAS_PROMO_ENDS ? (
+          <Link
+            className="flex items-center justify-between gap-4 rounded-[1.25rem] border px-5 py-4 shadow-sm transition hover:brightness-105"
+            style={{ background: "linear-gradient(135deg, #FBF7F0, #E6D2B5)", borderColor: "#B3202A33" }}
+            to="/christmas"
+          >
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.18em]" style={{ color: "#B3202A" }}>
+                Special event
+              </p>
+              <p className="mt-1 text-base font-semibold" style={{ color: "#1F5135" }}>
+                Christmas on Ingraham, Fri Dec 25 at 5pm, plus the Christmas game
+              </p>
+            </div>
+            <span className="shrink-0 rounded-full px-4 py-2 text-sm font-medium text-white" style={{ backgroundColor: "#B3202A" }}>
+              RSVP
+            </span>
+          </Link>
+        ) : null}
 
         {new Date() < THANKSGIVING_PROMO_ENDS ? (
           <Link
